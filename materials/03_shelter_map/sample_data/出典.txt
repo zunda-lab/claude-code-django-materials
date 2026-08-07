@@ -1,0 +1,14 @@
+出典：国土地理院ウェブサイト（https://hinanmap.gsi.go.jp/index.html）
+
+「指定緊急避難場所・指定避難所データ」ダウンロードサイトから
+東京都千代田区分（13101）を取得したものです。
+
+- 取得日: 2026-07-29
+- ダウンロード元: https://hinanmap.gsi.go.jp/hinanjocp/hinanbasho/koukaidate.html
+- 利用条件: 国土地理院コンテンツ利用規約
+  https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html
+- 中身は加工していません（ファイル名のみ 13101_2.csv から変更）
+- 「ご利用上の注意.txt」は文字コードを Shift_JIS から UTF-8 に変換しています
+  （本文は原文のまま。そのままでは Mac などで文字化けするため）
+
+同梱の「ご利用上の注意.txt」も必ずお読みください。

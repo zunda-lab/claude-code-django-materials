@@ -1,0 +1,6 @@
+.DS_Store
+**/.DS_Store
+
+# 顔写真は公開リポジトリに置かない（Udemy 添付で配布・docs §1.1）
+materials/01_employee_directory/sample_photos/*
+!materials/01_employee_directory/sample_photos/README.txt
